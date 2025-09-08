@@ -1,0 +1,21 @@
+about{
+          font-family: Arial, sans-serif;
+          background: #f0f8ff;
+          margin: 0;
+          padding: 2rem;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+    }     
+        
+        .about-wanderlust {
+            max-width: 600px;
+            background: #4a90e2;
+            color: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px;
+
+        }
+ 
